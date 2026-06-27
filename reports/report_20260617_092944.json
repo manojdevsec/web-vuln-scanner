@@ -1,0 +1,39 @@
+{
+    "target": "www.jainuniversity.ac.in",
+    "crawl_results": {
+        "urls": [],
+        "forms": [],
+        "scripts": [],
+        "apis": []
+    },
+    "fingerprint_results": {
+        "headers": {},
+        "raw_headers": {},
+        "technologies": [],
+        "cms": null,
+        "framework": null,
+        "waf": []
+    },
+    "findings": [
+        {
+            "title": "Missing Content-Security-Policy",
+            "severity": "Medium",
+            "description": "Content-Security-Policy header not found."
+        },
+        {
+            "title": "Missing Strict-Transport-Security",
+            "severity": "Medium",
+            "description": "Strict-Transport-Security header not found."
+        },
+        {
+            "title": "Missing X-Frame-Options",
+            "severity": "Medium",
+            "description": "X-Frame-Options header not found."
+        },
+        {
+            "title": "Missing X-Content-Type-Options",
+            "severity": "Medium",
+            "description": "X-Content-Type-Options header not found."
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+output/reports/*.pdf
+output/reports/*.html
+output/reports/*.json
+output/reports/*.csv
+
+*.db
+*.sqlite
+*.sqlite3
+
+.vscode/
+.idea/
+
+.env

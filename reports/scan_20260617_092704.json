@@ -1,0 +1,207 @@
+{
+    "target_url": "https://www.jainuniversity.ac.in",
+    "crawl_results": {
+        "urls": [
+            "https://www.jainuniversity.ac.in/",
+            "https://www.jainuniversity.ac.in/CEED",
+            "https://www.jainuniversity.ac.in/International",
+            "https://www.jainuniversity.ac.in/International/how-to-apply",
+            "https://www.jainuniversity.ac.in/International/international-governance",
+            "https://www.jainuniversity.ac.in/International/international-students",
+            "https://www.jainuniversity.ac.in/about",
+            "https://www.jainuniversity.ac.in/about/aventure",
+            "https://www.jainuniversity.ac.in/about/brand-jain",
+            "https://www.jainuniversity.ac.in/about/chancellor",
+            "https://www.jainuniversity.ac.in/about/collaborations-and-partnerships",
+            "https://www.jainuniversity.ac.in/about/disclaimer",
+            "https://www.jainuniversity.ac.in/about/governance",
+            "https://www.jainuniversity.ac.in/about/iqac",
+            "https://www.jainuniversity.ac.in/about/journal",
+            "https://www.jainuniversity.ac.in/about/minutes-of-meeting",
+            "https://www.jainuniversity.ac.in/about/newsletters",
+            "https://www.jainuniversity.ac.in/about/nirf",
+            "https://www.jainuniversity.ac.in/about/principal-officers",
+            "https://www.jainuniversity.ac.in/about/rankings-and-recognitions",
+            "https://www.jainuniversity.ac.in/about/samvigyan",
+            "https://www.jainuniversity.ac.in/about/social-science-perspective-cersse",
+            "https://www.jainuniversity.ac.in/about/university-advertisement",
+            "https://www.jainuniversity.ac.in/about/university-notifications",
+            "https://www.jainuniversity.ac.in/about/university-policies",
+            "https://www.jainuniversity.ac.in/about/university-services",
+            "https://www.jainuniversity.ac.in/about/university-vision-mission",
+            "https://www.jainuniversity.ac.in/about/vishwas-counseling-center",
+            "https://www.jainuniversity.ac.in/academics/allied-departments",
+            "https://www.jainuniversity.ac.in/academics/departments",
+            "https://www.jainuniversity.ac.in/academics/faculty",
+            "https://www.jainuniversity.ac.in/academics/nep",
+            "https://www.jainuniversity.ac.in/academics/postgraduate-programs-in-bangalore",
+            "https://www.jainuniversity.ac.in/academics/scholarships-offered-in-india",
+            "https://www.jainuniversity.ac.in/academics/school-and-centers",
+            "https://www.jainuniversity.ac.in/academics/undergraduate-programs-in-bangalore",
+            "https://www.jainuniversity.ac.in/academics/vocational-programs",
+            "https://www.jainuniversity.ac.in/admission",
+            "https://www.jainuniversity.ac.in/admission/cancellation-and-refund-rules",
+            "https://www.jainuniversity.ac.in/admission/eligibility-criteria-for-PG-admissions",
+            "https://www.jainuniversity.ac.in/admission/eligibility-criteria-for-UG-admissions",
+            "https://www.jainuniversity.ac.in/alumni",
+            "https://www.jainuniversity.ac.in/blogs",
+            "https://www.jainuniversity.ac.in/careers",
+            "https://www.jainuniversity.ac.in/contact/admissions-office",
+            "https://www.jainuniversity.ac.in/contact/best-colleges-with-best-study-campus",
+            "https://www.jainuniversity.ac.in/contact/hostel-accomodation",
+            "https://www.jainuniversity.ac.in/contact/other-contacts",
+            "https://www.jainuniversity.ac.in/contact/top-indian-university-with-best-colleges-with-location-maps",
+            "https://www.jainuniversity.ac.in/convocation/",
+            "https://www.jainuniversity.ac.in/crce",
+            "https://www.jainuniversity.ac.in/current-student/student-support",
+            "https://www.jainuniversity.ac.in/enquiry",
+            "https://www.jainuniversity.ac.in/feepayment",
+            "https://www.jainuniversity.ac.in/finearts/",
+            "https://www.jainuniversity.ac.in/jet-mba",
+            "https://www.jainuniversity.ac.in/jet-pg",
+            "https://www.jainuniversity.ac.in/jet-ug",
+            "https://www.jainuniversity.ac.in/kochi/",
+            "https://www.jainuniversity.ac.in/library-resource-center/",
+            "https://www.jainuniversity.ac.in/media",
+            "https://www.jainuniversity.ac.in/newweb-beta?from=live",
+            "https://www.jainuniversity.ac.in/placements",
+            "https://www.jainuniversity.ac.in/privacy-policy",
+            "https://www.jainuniversity.ac.in/program/management/mba-admission",
+            "https://www.jainuniversity.ac.in/programs",
+            "https://www.jainuniversity.ac.in/programs/post-doctoral-fellowship",
+            "https://www.jainuniversity.ac.in/programs/sports-education-research",
+            "https://www.jainuniversity.ac.in/programs/top-indian-university-for-engineering-and-technology-in-bangalore",
+            "https://www.jainuniversity.ac.in/programs/top-universities-for-applied-computing-programs",
+            "https://www.jainuniversity.ac.in/programs/top-universities-for-humanities-social-sciences-programs",
+            "https://www.jainuniversity.ac.in/programs/top-universities-for-languages-programs",
+            "https://www.jainuniversity.ac.in/programs/top-universities-for-management-programs",
+            "https://www.jainuniversity.ac.in/programs/top-universities-for-phd-programs",
+            "https://www.jainuniversity.ac.in/programs/top-universities-for-sciences-programs",
+            "https://www.jainuniversity.ac.in/programs/top-university-for-commerce-programs-in-bangalore",
+            "https://www.jainuniversity.ac.in/programs/top-university-for-design",
+            "https://www.jainuniversity.ac.in/programs/top-university-for-law-programs-in-bangalore",
+            "https://www.jainuniversity.ac.in/prospective-student",
+            "https://www.jainuniversity.ac.in/prospective-student/education",
+            "https://www.jainuniversity.ac.in/prospective-student/sports",
+            "https://www.jainuniversity.ac.in/refund-and-cancellation-policy",
+            "https://www.jainuniversity.ac.in/research",
+            "https://www.jainuniversity.ac.in/resources",
+            "https://www.jainuniversity.ac.in/school-of-law/",
+            "https://www.jainuniversity.ac.in/sdmca/",
+            "https://www.jainuniversity.ac.in/search",
+            "https://www.jainuniversity.ac.in/terms-and-conditions"
+        ],
+        "forms": [],
+        "scripts": [
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/popper.min.js",
+            "https://analytics.ahrefs.com/analytics.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/ladda.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/lazysizes.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/b_download_brouchure.js?d=1781668596",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/angular.min.js",
+            "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.4.0/angular-route.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/angular-ladda.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/bootstrap.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/jquery.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/owl.carousel.min.js",
+            "https://www.googletagmanager.com/gtag/js?id=G-3031VDTVS5",
+            "https://www.jainuniversity.ac.in/newweb-beta/feedback/assets/js/live.js?b=1781668596",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/jquery-3.2.1.slim.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/spin.min.js",
+            "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js",
+            "https://www.jainuniversity.ac.in/jain/home/assets/js/jquery-1.12.0.min.js",
+            "https://code.jquery.com/jquery-3.7.1.min.js"
+        ],
+        "apis": []
+    },
+    "fingerprint_results": {
+        "headers": {
+            "server": "cloudflare"
+        },
+        "raw_headers": {
+            "Date": "Wed, 17 Jun 2026 03:56:38 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "Server": "cloudflare",
+            "Access-Control-Allow-Origin": "*",
+            "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+            "Access-Control-Allow-Headers": "Content-Type, Authorization",
+            "Expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+            "Cache-Control": "no-store, no-cache, must-revalidate",
+            "Pragma": "no-cache",
+            "Set-Cookie": "ci_julive=247f86c8e1c60851b471be5a570eb0ea2d408b2f; expires=Wed, 17 Jun 2026 05:56:38 GMT; Max-Age=7200; path=/; HttpOnly",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=UblquhtXc6SuzfgYWvtUrOddWHyRAOE6hcpFCREy61Qbb6Erg6tnbgKn%2B4%2FBEZ%2FoR4slecaExNh3zUjSKypNtmTyJ7VgzVrqIKrvEuotMuXx7537UITZIK4rR%2BG3H61IWMD089clfWS1jxf4DU7izOAcUHgBBow%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "gzip",
+            "CF-RAY": "a0cf20217d4ffd88-SIN",
+            "alt-svc": "h3=\":443\"; ma=86400"
+        },
+        "technologies": [
+            "Angular"
+        ],
+        "cms": null,
+        "framework": null,
+        "waf": [
+            "Cloudflare"
+        ]
+    },
+    "findings": [
+        {
+            "title": "Missing Content-Security-Policy",
+            "severity": "Medium",
+            "description": "Content-Security-Policy header not found."
+        },
+        {
+            "title": "Missing Strict-Transport-Security",
+            "severity": "Medium",
+            "description": "Strict-Transport-Security header not found."
+        },
+        {
+            "title": "Missing X-Frame-Options",
+            "severity": "Medium",
+            "description": "X-Frame-Options header not found."
+        },
+        {
+            "title": "Missing X-Content-Type-Options",
+            "severity": "Medium",
+            "description": "X-Content-Type-Options header not found."
+        },
+        {
+            "title": "Wildcard CORS Policy",
+            "severity": "High",
+            "description": "Access-Control-Allow-Origin=*"
+        },
+        {
+            "title": "Sensitive File Exposed",
+            "severity": "High",
+            "description": "/robots.txt accessible"
+        },
+        {
+            "title": "Sensitive File Exposed",
+            "severity": "High",
+            "description": "/sitemap.xml accessible"
+        },
+        {
+            "title": "Interesting Directory Found",
+            "severity": "Info",
+            "description": "/login returned HTTP 301"
+        },
+        {
+            "title": "Interesting Directory Found",
+            "severity": "Info",
+            "description": "/uploads returned HTTP 301"
+        },
+        {
+            "title": "Interesting Directory Found",
+            "severity": "Info",
+            "description": "/images returned HTTP 301"
+        },
+        {
+            "title": "Interesting Directory Found",
+            "severity": "Info",
+            "description": "/assets returned HTTP 301"
+        }
+    ]
+}

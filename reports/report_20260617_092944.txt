@@ -1,0 +1,20 @@
+=====================================
+WEB VULNERABILITY SCAN REPORT
+=====================================
+
+Target: www.jainuniversity.ac.in
+
+FINDINGS
+-------------------------------------
+[Medium] Missing Content-Security-Policy
+Content-Security-Policy header not found.
+
+[Medium] Missing Strict-Transport-Security
+Strict-Transport-Security header not found.
+
+[Medium] Missing X-Frame-Options
+X-Frame-Options header not found.
+
+[Medium] Missing X-Content-Type-Options
+X-Content-Type-Options header not found.
+
