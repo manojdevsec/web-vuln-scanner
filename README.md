@@ -1,6 +1,6 @@
-# PurpleShield_by_manoj_aluri
+# Web Vulnerability Scanner by MANOJ. A, A B. Tech CSE Student
 
-Enterprise Web Vulnerability Scanner built using Python.
+Web Vulnerability Scanner built using Python.
 
 ## Features
 
